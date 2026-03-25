@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "gIULZ/vZBkw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\andreadt\\Documents\\Visual Studio 18\\TestNetwork\\TestNetwork.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\andreadt\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x86\\8.0.25\\microsoft.netcore.app.runtime.win-x86.8.0.25.nupkg.sha512",
+    "C:\\Users\\andreadt\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x86\\8.0.25\\microsoft.windowsdesktop.app.runtime.win-x86.8.0.25.nupkg.sha512",
+    "C:\\Users\\andreadt\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x86\\8.0.25\\microsoft.aspnetcore.app.runtime.win-x86.8.0.25.nupkg.sha512"
+  ],
+  "logs": []
+}

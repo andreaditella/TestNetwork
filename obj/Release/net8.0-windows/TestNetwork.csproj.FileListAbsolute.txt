@@ -1,0 +1,16 @@
+C:\Users\andreadt\Documents\Visual Studio 18\TestNetwork\bin\Release\net8.0-windows\TestNetwork.exe
+C:\Users\andreadt\Documents\Visual Studio 18\TestNetwork\bin\Release\net8.0-windows\TestNetwork.deps.json
+C:\Users\andreadt\Documents\Visual Studio 18\TestNetwork\bin\Release\net8.0-windows\TestNetwork.runtimeconfig.json
+C:\Users\andreadt\Documents\Visual Studio 18\TestNetwork\bin\Release\net8.0-windows\TestNetwork.dll
+C:\Users\andreadt\Documents\Visual Studio 18\TestNetwork\bin\Release\net8.0-windows\TestNetwork.pdb
+C:\Users\andreadt\Documents\Visual Studio 18\TestNetwork\obj\Release\net8.0-windows\TestNetwork.Form1.resources
+C:\Users\andreadt\Documents\Visual Studio 18\TestNetwork\obj\Release\net8.0-windows\TestNetwork.csproj.GenerateResource.cache
+C:\Users\andreadt\Documents\Visual Studio 18\TestNetwork\obj\Release\net8.0-windows\TestNetwork.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andreadt\Documents\Visual Studio 18\TestNetwork\obj\Release\net8.0-windows\TestNetwork.AssemblyInfoInputs.cache
+C:\Users\andreadt\Documents\Visual Studio 18\TestNetwork\obj\Release\net8.0-windows\TestNetwork.AssemblyInfo.cs
+C:\Users\andreadt\Documents\Visual Studio 18\TestNetwork\obj\Release\net8.0-windows\TestNetwork.csproj.CoreCompileInputs.cache
+C:\Users\andreadt\Documents\Visual Studio 18\TestNetwork\obj\Release\net8.0-windows\TestNetwork.dll
+C:\Users\andreadt\Documents\Visual Studio 18\TestNetwork\obj\Release\net8.0-windows\refint\TestNetwork.dll
+C:\Users\andreadt\Documents\Visual Studio 18\TestNetwork\obj\Release\net8.0-windows\TestNetwork.pdb
+C:\Users\andreadt\Documents\Visual Studio 18\TestNetwork\obj\Release\net8.0-windows\TestNetwork.genruntimeconfig.cache
+C:\Users\andreadt\Documents\Visual Studio 18\TestNetwork\obj\Release\net8.0-windows\ref\TestNetwork.dll
